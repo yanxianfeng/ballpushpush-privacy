@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>球球推推乐 第三方信息共享清单</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #f5f6f8;
+    color: #222;
+    font-family: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Heiti SC", sans-serif;
+    line-height: 1.9;
+    font-size: 16px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+  .card { background: #fff; border-radius: 12px; padding: 28px 30px; box-shadow: 0 2px 16px rgba(0,0,0,.06); }
+  h1 { font-size: 26px; text-align: center; margin: 8px 0 4px; }
+  h2 { font-size: 20px; margin: 32px 0 12px; padding-left: 10px; border-left: 5px solid #1a7a42; }
+  h3 { font-size: 17px; margin: 20px 0 8px; color: #1a7a42; }
+  h4 { font-size: 16px; margin: 16px 0 6px; color: #1a7a42; }
+  p { margin: 10px 0; text-align: justify; }
+  .lead { background: #eef8f1; border: 1px solid #cdeadd; border-radius: 8px; padding: 16px 18px; }
+  .lead p { margin: 8px 0; }
+  .meta { text-align: center; color: #666; font-size: 14px; margin: 6px 0 0; }
+  .toc { background: #fafafa; border: 1px solid #eee; border-radius: 8px; padding: 12px 22px; }
+  .toc p { margin: 6px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14px; }
+  th, td { border: 1px solid #d0d7de; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f0f4f1; }
+  a { color: #1a7a42; word-break: break-all; }
+  .nav { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; margin: 0 0 18px; font-size: 14px; }
+  .nav a { text-decoration: none; }
+  .nav a.on { font-weight: 700; text-decoration: underline; }
+  .note { color: #555; font-size: 14px; }
+  ul, ol { margin: 10px 0; padding-left: 26px; }
+  li { margin: 6px 0; text-align: justify; }
+  hr { border: 0; border-top: 1px solid #e5e5e5; margin: 24px 0; }
+  blockquote { margin: 12px 0; padding: 8px 16px; background: #fafafa; border-left: 4px solid #1a7a42; color: #333; }
+  code { background: #f3f5f7; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  @media (max-width: 520px) {
+    .card { padding: 20px 16px; }
+    body { font-size: 15px; }
+    table { font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav"><a href="./">隐私政策</a><a href="./terms.html">用户协议</a><a href="./children.html">儿童个人信息保护规则</a><a href="./third-party.html" class="on">第三方信息共享清单</a></nav>
+  <div class="card">
+    <h1>球球推推乐 第三方信息共享清单</h1>
+<p class="meta">更新日期：2026年12月19日　|　生效日期：2026年12月19日</p>
+<p>为向您提供本游戏服务，我们接入了第三方 SDK 或服务，部分个人信息可能由第三方在其服务过程中直接收集和处理，或由我们与其共享。我们依据《球球推推乐隐私政策》及法律法规要求，将相关情况列明如下。第三方对您个人信息的收集、使用、存储和保护适用其隐私政策；<strong>仅在您同意《球球推推乐隐私政策》后，相关 SDK 才会初始化并开始处理信息</strong>。</p>
+<h2>一、第三方 SDK 清单</h2>
+<table><thead><tr><th>序号</th><th>SDK 名称</th><th>运营方</th><th>使用目的</th><th>收集/使用的个人信息</th><th>共享方式</th><th>隐私政策链接</th></tr></thead><tbody>
+<tr><td>1</td><td>TapADN SDK（Dirichlet 聚合广告 SDK）</td><td>TapADN（Dirichlet）广告平台</td><td>广告投放、广告聚合、广告反作弊及广告效果统计</td><td>设备型号、操作系统版本、设备标识符（AndroidID/OAID 等）、IP 地址、网络状态、（可选）位置信息、传感器信息；网络、网络状态、安装应用、存储读写等系统权限（以实际申请为准）</td><td>SDK 直接收集；我们可能与其共享广告展示所必需的设备与网络信息</td><td><a href="https://ssp.dirichlet.cn/docs/agreement/">https://ssp.dirichlet.cn/docs/agreement/</a></td></tr>
+<tr><td>2</td><td>TapSDK（TapTap 登录）</td><td>易玩（上海）网络科技有限公司</td><td>TapTap 账号登录、账号身份识别</td><td>系统版本、设备型号、设备 CPU 信息、网络类型、AndroidID、设备内存信息；TapTap 账号信息（openId/unionId、昵称、头像、登录凭证）</td><td>SDK 直接收集并传输至 TapTap 平台</td><td><a href="https://developer.taptap.cn/docs/sdk/start/agreement/">https://developer.taptap.cn/docs/sdk/start/agreement/</a></td></tr>
+<tr><td>3</td><td>TapSDK（合规认证：实名认证与防沉迷）</td><td>易玩（上海）网络科技有限公司</td><td>实名认证、未成年人防沉迷（游戏时段/时长限制）</td><td>系统版本、设备型号、设备 CPU 信息、网络类型、AndroidID、设备内存信息、网络状态；TapTap 账号信息；实名认证信息（姓名、身份证件号码等，由 TapTap 平台及其合作方按照其规则收集和处理，我们仅获取认证结果：是否允许进入游戏、年龄段、剩余时长等）</td><td>SDK 直接收集/传输至 TapTap 平台；我们仅接收认证结果</td><td><a href="https://developer.taptap.cn/docs/sdk/start/agreement/">https://developer.taptap.cn/docs/sdk/start/agreement/</a></td></tr>
+</tbody></table>
+<h2>二、信息共享场景说明</h2>
+<ol><li><strong>TapTap 登录与合规认证</strong>：为完成账号登录、实名认证与防沉迷，TapSDK 在您同意隐私政策并触发登录/认证流程时，将登录与认证所必需的信息传输至 TapTap 平台。实名认证信息由 TapTap 平台收集和处理，我们仅获取认证结果，不接触、不存储您的身份证件号码。</li><li><strong>广告服务</strong>：TapADN 聚合广告 SDK 可能接入第三方广告网络，由相关第三方广告服务商直接收集和处理您的设备与网络信息以完成广告投放、反作弊与效果统计。具体第三方名单及处理规则以 TapADN 广告平台公示及对应广告服务商的隐私政策为准。</li><li><strong>TapTap 平台协议</strong>：TapTap 平台的《服务协议》《隐私政策》《儿童个人信息保护规则》详见： - 服务协议：https://www.taptap.cn/doc/terms/ - 隐私政策：https://www.taptap.cn/doc/privacy-policy/ - 儿童个人信息保护规则：https://www.taptap.cn/doc/children-privacy/</li></ol>
+<h2>三、特别说明</h2>
+<p>3.1 我们已关闭 TapADN 广告 SDK 读取已安装应用列表的能力，不收集您的应用列表信息。</p>
+<p>3.2 我们本身不运营业务服务器。游戏进度、金币、皮肤、设置等数据仅保存在您的设备本地；登录与认证相关信息由 TapTap 平台处理，广告相关信息由 TapADN 及其接入的广告服务商处理。</p>
+<p>3.3 本游戏当前处于无版号“开放试玩/测试”阶段，无内购、充值或付费项目。</p>
+<p>3.4 除上述情形外，我们不会主动与第三方共享您的个人信息；如未来新增第三方服务或变更共享范围，我们将更新本清单并依法重新征得您的同意。</p>
+<h2>四、联系我们</h2>
+<p>如您对本清单有任何疑问、意见或投诉，可通过以下方式联系我们：</p>
+<p>邮箱：yanxianfeng1997@sina.com</p>
+<p>我们将在十五个工作日内回复。</p>
+  </div>
+</div>
+</body>
+</html>
